@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this dataset when using these results."
+type: dataset
+title: "Experimental Data for Regime-Conditioned Normal-Evidence Reranking for Multivariate Time-Series Anomaly Detection"
+version: "1.0.0"
+license: CC-BY-4.0
+authors:
+  - family-names: "Yang"
+    given-names: "Ruixin"
+    affiliation: "University of Electronic Science and Technology of China"
+  - family-names: "Tang"
+    given-names: "Zhangchun"
+    affiliation: "University of Electronic Science and Technology of China"
+  - family-names: "Li"
+    given-names: "Xunbo"
+    affiliation: "University of Electronic Science and Technology of China"
+  - family-names: "Yan"
+    given-names: "Mingming"
+    affiliation: "University of Electronic Science and Technology of China"
+abstract: "Derived experimental results for Regime-Conditioned Normal-Evidence Reranking (RCNER) on TSB-AD-M. The dataset includes five-seed offline rankings, ablations, sensitivity analyses, cross-detector transfer, held-out comparisons for 48 eligible records and 33 distinct fingerprints, frozen online alarm metrics, event-duration summaries, timing measurements and causal replay checks. The source time series and point labels are available from the benchmark providers and are excluded from this release."
+keywords:
+  - anomaly detection
+  - multivariate time series
+  - industrial Internet of Things
+  - online monitoring
+  - TSB-AD-M
